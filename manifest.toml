@@ -7,7 +7,7 @@ name = "Home Assistant"
 description.en = "Home automation platform"
 description.fr = "Plateforme domotique"
 
-version = "2026.12.0~ynh1"
+version = "2026.12.1~ynh1"
 
 maintainers = ["ewilly"]
 
@@ -44,8 +44,8 @@ ram.runtime = "2G"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/home-assistant/core/archive/refs/tags/2026.12.0.tar.gz"
-    sha256 = "2f04c86e9bf6a861f3d87495c37e796d8112a68cd945a277ec935ca060ab8fdd"
+    url = "https://github.com/home-assistant/core/archive/refs/tags/2026.12.1.tar.gz"
+    sha256 = "f70f7d3fb09114abd4e5ebb919660f72c35f232683795de08803ef26600551bb"
 
     autoupdate.strategy = "latest_github_release"
 
